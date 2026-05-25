@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <meta name="theme-color" content="#0b0b0b" />
+  <title>KALETA - Menu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="logo.jpg" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div id="loader" aria-label="Chargement">
+    <div class="loader-inner">
+      <div class="loader-logo"><img src="logo.jpg" alt="KALETA" /></div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <header class="navbar" role="banner">
+    <div class="navbar-inner">
+      <a class="brand" href="index.html" data-nav>
+        <img src="logo.jpg" alt="KALETA" />
+        <span>KALETA</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" data-nav-toggle>
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav-links" aria-label="Liens" id="topNavLinks">
+        <a class="nav-link" href="index.html" data-nav><i class="fa-solid fa-house"></i> Accueil</a>
+        <a class="nav-link" href="menu.html" data-nav><i class="fa-solid fa-utensils"></i> Menu</a>
+        <a class="nav-link" href="galerie.html" data-nav><i class="fa-solid fa-images"></i> Galerie</a>
+        <a class="nav-link" href="reservation.html" data-nav><i class="fa-solid fa-calendar-check"></i> Réserver</a>
+        <a class="nav-link" href="contact.html" data-nav><i class="fa-solid fa-phone"></i> Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-circle" type="button" aria-label="Basculer thème"><i class="fa-solid fa-sun"></i></button>
+        <button class="icon-circle" type="button" aria-label="Ouvrir panier" data-open-cart><i class="fa-solid fa-bag-shopping"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page" aria-label="Menu">
+      <div class="section-title reveal">
+        <h2>Menu</h2>
+        <span class="line"></span>
+      </div>
+
+      <!-- LES ENTRÉES -->
+      <div class="section-title reveal" style="margin-top:22px">
+        <h2>LES ENTRÉES</h2>
+        <span class="line"></span>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>Macédoine</h3>
+            <p class="menu-item-price"><strong>5 000 F</strong></p>
+            <div class="prod-actions">
+              <button class="btn btn-add btn" type="button"
+                data-add-to-cart data-id="entree-macedoine" data-name="Macédoine" data-price="5000" data-image="logo.jpg">
+                <i class="fa-solid fa-cart-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>Salade niçoise</h3>
+            <p class="menu-item-price"><strong>5 000 F</strong></p>
+            <div class="prod-actions">
+              <button class="btn btn-add btn" type="button"
+                data-add-to-cart data-id="entree-salade-nicoise" data-name="Salade niçoise" data-price="5000" data-image="logo.jpg">
+                <i class="fa-solid fa-cart-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>Salade verte</h3>
+            <p class="menu-item-price"><strong>2 000 F</strong></p>
+            <div class="prod-actions">
+              <button class="btn btn-add btn" type="button"
+                data-add-to-cart data-id="entree-salade-verte" data-name="Salade verte" data-price="2000" data-image="logo.jpg">
+                <i class="fa-solid fa-cart-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- SPÉCIALITÉ CHOUKOUYA -->
+      <div class="section-title reveal" style="margin-top:22px">
+        <h2>SPÉCIALITÉ CHOUKOUYA</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>Choukouya</h3>
+            <p class="menu-item-price"><strong>8 000 F</strong></p>
+            <div class="prod-actions">
+              <button class="btn btn-add btn" type="button"
+                data-add-to-cart data-id="choukouya" data-name="Choukouya" data-price="8000" data-image="logo.jpg">
+                <i class="fa-solid fa-cart-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>Accompagnements</h3>
+            <div class="list-micro">
+              <div>Riz</div>
+              <div>Alloco frits</div>
+              <div>Akpa</div>
+              <div>Akpan</div>
+            </div>
+            <p style="color:var(--muted);font-size:12.5px;margin-top:10px">Ajoutez ces accompagnements depuis le panier quand disponible.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- NOS PLATS AFRICAINS -->
+      <div class="section-title reveal" style="margin-top:22px">
+        <h2>NOS PLATS AFRICAINS</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal"><div class="card-body"><h3>Riz + côtelettes grillées</h3><p class="menu-item-price"><strong>7 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af1" data-name="Riz + côtelettes grillées" data-price="7000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Riz blanc + viande</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af2" data-name="Riz blanc + viande" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Riz au gras + demi poulet</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af3" data-name="Riz au gras + demi poulet" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Riz au gras + quart de poulet</h3><p class="menu-item-price"><strong>3 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af4" data-name="Riz au gras + quart de poulet" data-price="3000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Riz blanc + demi poulet braisé</h3><p class="menu-item-price"><strong>3 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af5" data-name="Riz blanc + demi poulet braisé" data-price="3000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Riz blanc + quart de poulet braisé</h3><p class="menu-item-price"><strong>3 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af6" data-name="Riz blanc + quart de poulet braisé" data-price="3000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Riz blanc + poisson braisé</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af7" data-name="Riz blanc + poisson braisé" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Attiéké poisson braisé</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af8" data-name="Attiéké poisson braisé" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Akpan + poisson (Kaleta)</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af9" data-name="Akpan + poisson (Kaleta)" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Alloco + poulet</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af10" data-name="Alloco + poulet" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Alloco + poisson braisé</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af11" data-name="Alloco + poisson braisé" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Frites + poisson braisé</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af12" data-name="Frites + poisson braisé" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Frites + quart de poulet</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af13" data-name="Frites + quart de poulet" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Tlibo assro cuit</h3><p class="menu-item-price"><strong>6 800 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af14" data-name="Tlibo assro cuit" data-price="6800" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Spaghetti blanc</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af15" data-name="Spaghetti blanc" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Spaghetti rouge</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af16" data-name="Spaghetti rouge" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Spaghetti aux légumes</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af17" data-name="Spaghetti aux légumes" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Fufu + sauce blanche</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af18" data-name="Fufu + sauce blanche" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Fufu + sauce rouge</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="af19" data-name="Fufu + sauce rouge" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+      </div>
+
+      <!-- FAST-FOOD KALETA -->
+      <div class="section-title reveal" style="margin-top:22px">
+        <h2>FAST-FOOD KALETA</h2>
+        <span class="line"></span>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal"><div class="card-body"><h3>Shawarma poulet</h3><p class="menu-item-price"><strong>2 500 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="ff1" data-name="Shawarma poulet" data-price="2500" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Shawarma viande</h3><p class="menu-item-price"><strong>3 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="ff2" data-name="Shawarma viande" data-price="3000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Burger Kaleta</h3><p class="menu-item-price"><strong>3 500 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="ff3" data-name="Burger Kaleta" data-price="3500" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Cheeseburger</h3><p class="menu-item-price"><strong>4 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="ff4" data-name="Cheeseburger" data-price="4000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Pizza Kaleta spécial</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="ff5" data-name="Pizza Kaleta spécial" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+        <article class="card reveal"><div class="card-body"><h3>Pizza poulet</h3><p class="menu-item-price"><strong>5 000 F</strong></p><button class="btn btn-add btn" type="button" data-add-to-cart data-id="ff6" data-name="Pizza poulet" data-price="5000" data-image="logo.jpg"><i class="fa-solid fa-cart-plus"></i></button></div></article>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Drawer cart -->
+  <div class="drawer-overlay" aria-hidden="true"></div>
+  <aside class="drawer" aria-label="Panier">
+    <div class="drawer-header">
+      <h3>Votre panier</h3>
+      <button class="drawer-close" type="button" data-drawer-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body"><div id="cartItems"></div></div>
+    <div class="drawer-footer">
+      <div class="total-row"><span>Total</span><strong id="cartTotal">0 F</strong></div>
+      <div class="drawer-btns">
+        <button class="btn btn-danger btn" type="button" data-cart-clear><i class="fa-solid fa-trash"></i> Vider</button>
+        <button class="btn btn-wa btn" type="button" data-cart-whatsapp><i class="fa-brands fa-whatsapp"></i> Commander</button>
+      </div>
+      <div style="height:10px"></div>
+      <button class="btn btn-ghost btn" type="button" data-cart-continue><i class="fa-solid fa-arrow-left"></i> Continuer</button>
+    </div>
+  </aside>
+
+  <nav class="bottom-nav" aria-label="Navigation bas">
+    <div class="bar">
+      <a class="bottom-item" href="index.html" data-nav><i class="fa-solid fa-house"></i><span>Accueil</span></a>
+      <a class="bottom-item" href="menu.html" data-nav><i class="fa-solid fa-utensils"></i><span>Menu</span></a>
+      <a class="bottom-item" href="galerie.html" data-nav><i class="fa-solid fa-images"></i><span>Galerie</span></a>
+      <a class="bottom-item" href="reservation.html" data-nav><i class="fa-solid fa-calendar-check"></i><span>Réserver</span></a>
+      <button class="bottom-item" type="button" data-open-cart aria-label="Panier"><i class="fa-solid fa-bag-shopping"></i><span>Panier <span data-cart-count style="display:none" class="cart-badge"></span></span></button>
+    </div>
+  </nav>
+
+  <div id="toastWrap" class="toast-wrap" aria-live="polite" aria-atomic="true"><div class="toast"><strong>Info</strong></div></div>
+
+  <a id="waFloat" href="#" aria-label="WhatsApp" onclick="return false;" data-cart-whatsapp>
+    <i class="fa-brands fa-whatsapp" style="font-size:22px"></i>
+  </a>
+  <button id="backToTop" type="button" aria-label="Retour en haut"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

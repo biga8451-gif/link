@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <meta name="theme-color" content="#0b0b0b" />
+  <title>KALETA - Galerie</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="logo.jpg" />
+  <link rel="manifest" href="manifest.json" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div id="loader" aria-label="Chargement">
+    <div class="loader-inner">
+      <div class="loader-logo"><img src="logo.jpg" alt="KALETA" /></div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <header class="navbar" role="banner">
+    <div class="navbar-inner">
+      <a class="brand" href="index.html" data-nav>
+        <img src="logo.jpg" alt="KALETA" />
+        <span>KALETA</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" data-nav-toggle>
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav-links" aria-label="Liens" id="topNavLinks">
+        <a class="nav-link" href="index.html" data-nav><i class="fa-solid fa-house"></i> Accueil</a>
+        <a class="nav-link" href="menu.html" data-nav><i class="fa-solid fa-utensils"></i> Menu</a>
+        <a class="nav-link" href="galerie.html" data-nav><i class="fa-solid fa-images"></i> Galerie</a>
+        <a class="nav-link" href="reservation.html" data-nav><i class="fa-solid fa-calendar-check"></i> Réserver</a>
+        <a class="nav-link" href="contact.html" data-nav><i class="fa-solid fa-phone"></i> Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-circle" type="button" aria-label="Basculer thème"><i class="fa-solid fa-sun"></i></button>
+        <button class="icon-circle" type="button" aria-label="Ouvrir panier" data-open-cart><i class="fa-solid fa-bag-shopping"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page">
+      <div class="section-title reveal">
+        <h2>Galerie</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="masonry" aria-label="Galerie d'images">
+        <!-- Images (placeholders si absents) -->
+        <div class="gal-item reveal"><button type="button" data-lightbox-open data-src="154cd49f-48f4-4f99-ae90-a3c72ad9813a.png"><img src="154cd49f-48f4-4f99-ae90-a3c72ad9813a.png" alt="Image 1" loading="lazy" onerror="this.src='logo.jpg'" /></button></div>
+        <div class="gal-item reveal"><button type="button" data-lightbox-open data-src="1b4f51bb-e2fc-4e85-9fb4-6692f7e0a4a7.png"><img src="1b4f51bb-e2fc-4e85-9fb4-6692f7e0a4a7.png" alt="Image 2" loading="lazy" onerror="this.src='logo.jpg'" /></button></div>
+        <div class="gal-item reveal"><button type="button" data-lightbox-open data-src="4170ac80-4687-4a67-999e-5378cd75fffd.png"><img src="4170ac80-4687-4a67-999e-5378cd75fffd.png" alt="Image 3" loading="lazy" onerror="this.src='logo.jpg'" /></button></div>
+        <div class="gal-item reveal"><button type="button" data-lightbox-open data-src="77348c0e-a7d8-4d33-b4a5-7b15e2699b1f.png"><img src="77348c0e-a7d8-4d33-b4a5-7b15e2699b1f.png" alt="Image 4" loading="lazy" onerror="this.src='logo.jpg'" /></button></div>
+        <div class="gal-item reveal"><button type="button" data-lightbox-open data-src="77407541-9d21-4a74-affe-a04604636e58.png"><img src="77407541-9d21-4a74-affe-a04604636e58.png" alt="Image 5" loading="lazy" onerror="this.src='logo.jpg'" /></button></div>
+        <div class="gal-item reveal"><button type="button" data-lightbox-open data-src="c6fa600f-86b4-4c8f-a66b-f929ab5ffc58.png"><img src="c6fa600f-86b4-4c8f-a66b-f929ab5ffc58.png" alt="Image 6" loading="lazy" onerror="this.src='logo.jpg'" /></button></div>
+        <div class="gal-item reveal"><button type="button" data-lightbox-open data-src="e9299a2e-2f38-41b3-93ad-6f7907ed49cd.png"><img src="e9299a2e-2f38-41b3-93ad-6f7907ed49cd.png" alt="Image 7" loading="lazy" onerror="this.src='logo.jpg'" /></button></div>
+
+
+        <!-- Vidéo -->
+        <div class="gal-item reveal">
+          <button type="button" data-lightbox-open data-src="vid.mp4" aria-label="Voir la vidéo">
+            <img src="logo.jpg" alt="Vidéo" loading="lazy" />
+          </button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightboxOverlay" class="lightbox-overlay" aria-hidden="true">
+    <div class="lightbox">
+      <div class="lightbox-head">
+        <div style="font-weight:900;letter-spacing:.06em">KALETA</div>
+        <button type="button" data-lightbox-close aria-label="Fermer la galerie"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div style="padding:12px">
+        <img src="" alt="Aperçu" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer cart -->
+  <div class="drawer-overlay" aria-hidden="true"></div>
+  <aside class="drawer" aria-label="Panier">
+    <div class="drawer-header">
+      <h3>Votre panier</h3>
+      <button class="drawer-close" type="button" data-drawer-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body"><div id="cartItems"></div></div>
+    <div class="drawer-footer">
+      <div class="total-row"><span>Total</span><strong id="cartTotal">0 F</strong></div>
+      <div class="drawer-btns">
+        <button class="btn btn-danger btn" type="button" data-cart-clear><i class="fa-solid fa-trash"></i> Vider</button>
+        <button class="btn btn-wa btn" type="button" data-cart-whatsapp><i class="fa-brands fa-whatsapp"></i> Commander</button>
+      </div>
+      <div style="height:10px"></div>
+      <button class="btn btn-ghost btn" type="button" data-cart-continue><i class="fa-solid fa-arrow-left"></i> Continuer</button>
+    </div>
+  </aside>
+
+  <nav class="bottom-nav" aria-label="Navigation bas">
+    <div class="bar">
+      <a class="bottom-item" href="index.html" data-nav><i class="fa-solid fa-house"></i><span>Accueil</span></a>
+      <a class="bottom-item" href="menu.html" data-nav><i class="fa-solid fa-utensils"></i><span>Menu</span></a>
+      <a class="bottom-item" href="galerie.html" data-nav><i class="fa-solid fa-images"></i><span>Galerie</span></a>
+      <a class="bottom-item" href="reservation.html" data-nav><i class="fa-solid fa-calendar-check"></i><span>Réserver</span></a>
+      <button class="bottom-item" type="button" data-open-cart aria-label="Panier"><i class="fa-solid fa-bag-shopping"></i><span>Panier <span data-cart-count style="display:none" class="cart-badge"></span></span></button>
+    </div>
+  </nav>
+
+  <div id="toastWrap" class="toast-wrap" aria-live="polite" aria-atomic="true"><div class="toast"><strong>Info</strong></div></div>
+  <a id="waFloat" href="#" aria-label="WhatsApp" onclick="return false;" data-cart-whatsapp><i class="fa-brands fa-whatsapp" style="font-size:22px"></i></a>
+  <button id="backToTop" type="button" aria-label="Retour en haut"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
